@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Морський Лаваш — Найкраща шаурма у Чорноморську</title>
+    <!-- Підключення Tailwind CSS для сучасної адаптивної верстки -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Підключення шрифту Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brandDark: '#1E1E1E',
+                        brandCard: '#2A2A2A',
+                        brandOrange: '#FF5722',
+                        brandOrangeHover: '#E64A19',
+                        brandCream: '#FFF8F0',
+                        brandGreen: '#4CAF50',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brandDark text-brandCream font-sans antialiased selection:bg-brandOrange selection:text-white">
+
+    <!-- Шапка сайту (Header) з логотипом та навігацією -->
+    <header class="sticky top-0 z-50 bg-brandDark/95 backdrop-blur-md border-b-2 border-brandOrange px-4 sm:px-8 py-4">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <!-- Текстово-графічний SVG логотип -->
+            <a href="#" class="flex items-center gap-3 text-xl sm:text-2xl font-extrabold tracking-wide text-brandCream hover:opacity-90 transition">
+                <svg width="40" height="40" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                    <circle cx="32" cy="32" r="30" fill="#FF5722"/>
+                    <path d="M20 44L44 20C47 23 47 28 44 31L31 44C28 47 23 47 20 44Z" fill="#FFF8F0"/>
+                    <path d="M25 39L39 25" stroke="#4CAF50" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M16 28C16 20 24 14 32 14" stroke="#FFF8F0" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+                <span>МОРСЬКИЙ <span class="text-brandOrange">ЛАВАШ</span></span>
+            </a>
+
+            <!-- Навігаційне меню -->
+            <nav>
+                <ul class="flex flex-wrap gap-5 sm:gap-8 text-sm sm:text-base font-semibold">
+                    <li><a href="#advantages" class="hover:text-brandOrange transition-colors py-2">Переваги</a></li>
+                    <li><a href="#menu" class="hover:text-brandOrange transition-colors py-2">Меню</a></li>
+                    <li><a href="#contacts" class="hover:text-brandOrange transition-colors py-2">Контакти та Замовлення</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Головний екран (Hero Section) -->
+    <section class="relative py-20 sm:py-28 px-4 sm:px-8 text-center border-b border-neutral-800 bg-cover bg-center"
+             style="background-image: linear-gradient(rgba(30, 30, 30, 0.82), rgba(30, 30, 30, 0.92)), url('https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=1400&q=80');">
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-block bg-brandGreen text-white px-4 py-1.5 rounded-full text-sm font-bold mb-5 shadow-md">
+                📍 Одеська обл., м. Чорноморськ
+            </span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight mb-5 text-brandCream">
+                Гаряча шаурма на вугіллі <span class="text-brandOrange">біля самого моря</span>
+            </h1>
+            <p class="text-base sm:text-xl text-neutral-300 mb-8 max-w-2xl mx-auto leading-relaxed">
+                Соковите м'ясо з мангалу, хрусткий лаваш, свіжі овочі та авторські соуси без майонезу. Готуємо з душею за 5 хвилин!
+            </p>
+            <a href="#menu" class="inline-block bg-brandOrange hover:bg-brandOrangeHover text-white font-bold text-base sm:text-lg px-8 py-4 rounded-xl shadow-lg hover:-translate-y-0.5 transition-all">
+                Обрати шаурму
+            </a>
+        </div>
+    </section>
+
+    <!-- Блок переваг -->
+    <section id="advantages" class="py-16 px-4 sm:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-2xl sm:text-4xl font-bold mb-3">Чому обирають нас</h2>
+            <div class="w-16 h-1 bg-brandOrange mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Перевага 1 -->
+            <div class="bg-brandCard p-6 rounded-2xl border-l-4 border-brandGreen shadow-md hover:shadow-xl transition">
+                <h3 class="text-brandOrange text-xl font-bold mb-3">🔥 М'ясо на вугіллі</h3>
+                <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+                    Використовуємо лише свіже фермерське філе, яке маринуємо за секретним рецептом та обсмажуємо на живому вогні.
+                </p>
+            </div>
+            <!-- Перевага 2 -->
+            <div class="bg-brandCard p-6 rounded-2xl border-l-4 border-brandGreen shadow-md hover:shadow-xl transition">
+                <h3 class="text-brandOrange text-xl font-bold mb-3">🥬 Свіжі овочі</h3>
+                <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+                    Щоранку отримуємо хрусткі огірки, стиглі томати та зелень від місцевих фермерів Одещини.
+                </p>
+            </div>
+            <!-- Перевага 3 -->
+            <div class="bg-brandCard p-6 rounded-2xl border-l-4 border-brandGreen shadow-md hover:shadow-xl transition">
+                <h3 class="text-brandOrange text-xl font-bold mb-3">🥣 Авторські соуси</h3>
+                <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+                    Ніякого дешевого майонезу! Готуємо фірмовий білий йогуртово-часниковий та пряний томатний соуси власноруч.
+                </p>
+            </div>
+            <!-- Перевага 4 -->
+            <div class="bg-brandCard p-6 rounded-2xl border-l-4 border-brandGreen shadow-md hover:shadow-xl transition">
+                <h3 class="text-brandOrange text-xl font-bold mb-3">⚡ Швидка видача</h3>
+                <p class="text-neutral-300 text-sm sm:text-base leading-relaxed">
+                    Замовляйте онлайн на сайті та забирайте гарячу шаурму без черги дорогою на пляж чи в парк.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Меню закладу -->
+    <section id="menu" class="py-16 px-4 sm:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-2xl sm:text-4xl font-bold mb-3">Наше меню</h2>
+            <div class="w-16 h-1 bg-brandOrange mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Картка 1 -->
+            <div class="bg-brandCard rounded-2xl overflow-hidden shadow-lg flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+                <img src="https://images.unsplash.com/photo-1662116765994-1e4200c43589?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/2A2A2A/FFF8F0?text=Класична+з+куркою'"
+                     alt="Класична з куркою" class="w-full h-48 object-cover">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-brandCream">Класична з куркою</h3>
+                        <p class="text-neutral-300 text-sm mb-4">
+                            Куряче стегно на вугіллі, капуста, свіжий огірок, томат, маринована цибуля, білий та червоний соуси.
+                        </p>
+                    </div>
+                    <div class="flex justify-between items-center pt-3 border-t border-neutral-700">
+                        <span class="text-xl font-extrabold text-brandGreen">130 ₴</span>
+                        <a href="#contacts" onclick="selectItem('Класична з куркою')"
+                           class="bg-brandOrange hover:bg-brandOrangeHover text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition">
+                            Замовити
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Картка 2 -->
+            <div class="bg-brandCard rounded-2xl overflow-hidden shadow-lg flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+                <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/2A2A2A/FFF8F0?text=Фірмова+Чорноморська'"
+                     alt="Фірмова Чорноморська" class="w-full h-48 object-cover">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-brandCream">Фірмова «Чорноморська»</h3>
+                        <p class="text-neutral-300 text-sm mb-4">
+                            Подвійна порція м'яса, тягучий сир сулугуні, хрустка картопля фрі, свіжі овочі та часниковий соус.
+                        </p>
+                    </div>
+                    <div class="flex justify-between items-center pt-3 border-t border-neutral-700">
+                        <span class="text-xl font-extrabold text-brandGreen">165 ₴</span>
+                        <a href="#contacts" onclick="selectItem('Фірмова Чорноморська')"
+                           class="bg-brandOrange hover:bg-brandOrangeHover text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition">
+                            Замовити
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Картка 3 -->
+            <div class="bg-brandCard rounded-2xl overflow-hidden shadow-lg flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+                <img src="https://images.unsplash.com/photo-1644704170910-a0cdf183649b?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/2A2A2A/FFF8F0?text=Мексиканська+з+яловичиною'"
+                     alt="Мексиканська з яловичиною" class="w-full h-48 object-cover">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-brandCream">Мексиканська з яловичиною</h3>
+                        <p class="text-neutral-300 text-sm mb-4">
+                            Соковита телятина гриль, перець халапеньйо, кукурудза, томати, червона цибуля та гострий соус сальса.
+                        </p>
+                    </div>
+                    <div class="flex justify-between items-center pt-3 border-t border-neutral-700">
+                        <span class="text-xl font-extrabold text-brandGreen">175 ₴</span>
+                        <a href="#contacts" onclick="selectItem('Мексиканська з яловичиною')"
+                           class="bg-brandOrange hover:bg-brandOrangeHover text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition">
+                            Замовити
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Картка 4 -->
+            <div class="bg-brandCard rounded-2xl overflow-hidden shadow-lg flex flex-col justify-between hover:-translate-y-1.5 transition-transform duration-300">
+                <img src="https://images.unsplash.com/photo-1593001874117-c99c800e3eb7?auto=format&fit=crop&w=600&q=80"
+                     onerror="this.src='https://placehold.co/600x400/2A2A2A/FFF8F0?text=З+хрустким+фалафелем'"
+                     alt="З хрустким фалафелем" class="w-full h-48 object-cover">
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-brandCream">З хрустким фалафелем</h3>
+                        <p class="text-neutral-300 text-sm mb-4">
+                            Нутові кульки зі спеціями, хумус, свіжі овочі, зелень, мариновані огірки та кунжутний соус тахіні.
+                        </p>
+                    </div>
+                    <div class="flex justify-between items-center pt-3 border-t border-neutral-700">
+                        <span class="text-xl font-extrabold text-brandGreen">125 ₴</span>
+                        <a href="#contacts" onclick="selectItem('З хрустким фалафелем')"
+                           class="bg-brandOrange hover:bg-brandOrangeHover text-white font-semibold text-sm px-4 py-2.5 rounded-lg transition">
+                            Замовити
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакти та форма швидкого замовлення -->
+    <section id="contacts" class="py-16 px-4 sm:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-2xl sm:text-4xl font-bold mb-3">Де нас знайти та швидке замовлення</h2>
+            <div class="w-16 h-1 bg-brandOrange mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 bg-brandCard p-6 sm:p-10 rounded-3xl shadow-xl">
+            <!-- Контактна інформація -->
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-brandOrange text-xl font-bold mb-2">📍 Наша адреса</h3>
+                    <p class="text-base sm:text-lg text-brandCream">
+                        <strong>Одеська область, м. Чорноморськ</strong><br>
+                        проспект Миру, 15 (біля входу в Приморський парк)
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-brandOrange text-xl font-bold mb-2">🕒 Графік роботи</h3>
+                    <p class="text-base sm:text-lg text-neutral-300">Щодня: з 10:00 до 22:00</p>
+                </div>
+
+                <div>
+                    <h3 class="text-brandOrange text-xl font-bold mb-2">📞 Контакти</h3>
+                    <p class="text-base sm:text-lg text-neutral-300 mb-1">
+                        Телефон: <a href="tel:+380935550199" class="text-brandCream font-bold hover:text-brandOrange transition">+38 (093) 555-01-99</a>
+                    </p>
+                    <p class="text-base sm:text-lg text-neutral-300">
+                        Instagram / Telegram: <span class="text-brandCream font-bold">@morskyi_lavash_chornomorsk</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Інтерактивна форма передзамовлення -->
+            <form id="order-form" onsubmit="submitOrder(event)" class="flex flex-col gap-4">
+                <h3 class="text-xl font-bold text-brandCream mb-1">Оформити передзамовлення</h3>
+
+                <input type="text" id="client-name" placeholder="Ваше ім'я" required
+                       class="w-full p-3.5 rounded-xl bg-brandDark border border-neutral-700 text-brandCream placeholder-neutral-400 focus:outline-none focus:border-brandOrange transition">
+
+                <input type="tel" id="client-phone" placeholder="Ваш номер телефону (+380...)" required
+                       class="w-full p-3.5 rounded-xl bg-brandDark border border-neutral-700 text-brandCream placeholder-neutral-400 focus:outline-none focus:border-brandOrange transition">
+
+                <select id="shawarma-choice"
+                        class="w-full p-3.5 rounded-xl bg-brandDark border border-neutral-700 text-brandCream focus:outline-none focus:border-brandOrange transition">
+                    <option value="Класична з куркою">Класична з куркою — 130 ₴</option>
+                    <option value="Фірмова Чорноморська">Фірмова «Чорноморська» — 165 ₴</option>
+                    <option value="Мексиканська з яловичиною">Мексиканська з яловичиною — 175 ₴</option>
+                    <option value="З хрустким фалафелем">З хрустким фалафелем — 125 ₴</option>
+                </select>
+
+                <textarea id="client-notes" rows="3" placeholder="Побажання (наприклад: без цибулі або більше соусу)"
+                          class="w-full p-3.5 rounded-xl bg-brandDark border border-neutral-700 text-brandCream placeholder-neutral-400 focus:outline-none focus:border-brandOrange transition"></textarea>
+
+                <button type="submit"
+                        class="w-full bg-brandOrange hover:bg-brandOrangeHover text-white font-bold text-lg py-3.5 rounded-xl shadow-md hover:-translate-y-0.5 transition-all cursor-pointer">
+                    Відправити замовлення
+                </button>
+
+                <!-- Блок повідомлення про успішне замовлення -->
+                <div id="form-status" class="hidden p-4 rounded-xl bg-brandGreen/20 border border-brandGreen text-brandGreen font-semibold text-sm sm:text-base">
+                    ✅ Дякуємо! Ваше замовлення прийнято. Зачекайте дзвінка оператора.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Підвал сайту (Footer) -->
+    <footer class="bg-neutral-950 border-t border-neutral-800 py-6 px-4 text-center text-neutral-400 text-sm">
+        <p>© 2026 «Морський Лаваш» — м. Чорноморськ, Одеська область. Усі права захищено.</p>
+    </footer>
+
+    <!-- Скрипт інтерактивності вибору страви та відправки форми -->
+    <script>
+        /**
+         * Підставляє обрану з меню шаурму у випадаючий список форми замовлення
+         * @param {string} itemName - Назва обраної позиції меню
+         */
+        function selectItem(itemName) {
+            try {
+                const selectElement = document.getElementById('shawarma-choice');
+                if (selectElement) {
+                    selectElement.value = itemName;
+                }
+            } catch (error) {
+                console.error('Помилка під час вибору страви:', error);
+            }
+        }
+
+        /**
+         * Обробляє відправку форми замовлення без перезавантаження сторінки
+         * @param {Event} event - Подія відправки форми
+         */
+        function submitOrder(event) {
+            event.preventDefault();
+            try {
+                const nameInput = document.getElementById('client-name');
+                const dishSelect = document.getElementById('shawarma-choice');
+                const statusBox = document.getElementById('form-status');
+
+                if (statusBox && nameInput && dishSelect) {
+                    statusBox.textContent = `✅ Дякуємо, ${nameInput.value.trim()}! Ваше замовлення («${dishSelect.value}») прийнято. Зачекайте дзвінка оператора.`;
+                    statusBox.classList.remove('hidden');
+                }
+
+                event.target.reset();
+            } catch (error) {
+                console.error('Помилка обробки замовлення:', error);
+            }
+        }
+    </script>
+
+</body>
+</html>
